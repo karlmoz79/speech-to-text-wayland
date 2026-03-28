@@ -1,0 +1,117 @@
+@define-color voxflow_ember #ff7b52;
+@define-color voxflow_glow #ffc08a;
+@define-color voxflow_panel rgba(28, 18, 15, 0.94);
+@define-color voxflow_panel_alt rgba(72, 31, 20, 0.92);
+@define-color voxflow_line rgba(255, 255, 255, 0.10);
+@define-color voxflow_soft rgba(255, 255, 255, 0.72);
+
+.history-sidebar {
+  border-radius: 24px;
+  padding: 8px;
+}
+
+.transcript-frame {
+  border-radius: 24px;
+  padding: 8px;
+}
+
+.transcript-view {
+  background-color: transparent;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.status-label {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.action-bar {
+  padding-top: 4px;
+}
+
+.recording-popup-window {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.recording-popup-backdrop {
+  background-color: transparent;
+  padding: 18px;
+}
+
+.recording-popup-card {
+  background-image: linear-gradient(135deg, @voxflow_panel, @voxflow_panel_alt);
+  border-radius: 28px;
+  border: 1px solid @voxflow_line;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.26);
+  padding: 8px;
+}
+
+.mic-badge {
+  background-image: radial-gradient(circle at center, rgba(255, 192, 138, 0.28), rgba(255, 123, 82, 0.92));
+  color: white;
+  min-width: 64px;
+  min-height: 64px;
+  border-radius: 999px;
+}
+
+.recording-badge {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: @voxflow_glow;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.recording-headline {
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.recording-detail {
+  color: @voxflow_soft;
+  font-size: 14px;
+}
+
+.recording-spinner {
+  color: @voxflow_glow;
+}
+
+.wave-bar {
+  background-color: rgba(255, 255, 255, 0.18);
+  min-width: 8px;
+  border-radius: 999px;
+}
+
+.wave-short {
+  min-height: 18px;
+}
+
+.wave-medium {
+  min-height: 28px;
+}
+
+.wave-tall {
+  min-height: 40px;
+  background-image: linear-gradient(180deg, rgba(255, 192, 138, 0.95), rgba(255, 123, 82, 0.88));
+}
+
+.recording-secondary {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+.recording-primary {
+  background-image: linear-gradient(135deg, #ffb37a, #ff7b52);
+  color: #241813;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 700;
+}
